@@ -1,3 +1,5 @@
+
+
 # Books-com-tw Crawler
 
 [![NPM version](https://img.shields.io/npm/v/books-com-tw-crawler.svg)](https://www.npmjs.com/package/books-com-tw-crawler)
@@ -104,7 +106,7 @@ import booksComTwCrawler from 'books-com-tw-crawler';
 const result = await booksComTwCrawler(
   keyword, // string. Necessary.
            // If you set it as null, it will get an error.
-  page, // number. Positive integer. Default: 1.
+  page, // number. Optional. Positive integer. Default: 1.
         // Every page only shows maximum 60 results.
 );
 ```
